@@ -1,0 +1,129 @@
+
+# ==========================================
+# NODE MODULES
+# ==========================================
+node_modules/
+**/node_modules/
+
+# ==========================================
+# ENVIRONMENT VARIABLES - SENSITIVE DATA
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ==========================================
+# BUILD FILES
+# ==========================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+
+# ==========================================
+# LOG FILES
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# CACHE FILES
+# ==========================================
+.cache/
+.parcel-cache/
+.vite/
+.eslintcache/
+.stylelintcache/
+*.tsbuildinfo
+
+# ==========================================
+# DATABASE / LOCAL DATA
+# ==========================================
+data/
+database/
+mongodb-data/
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# UPLOADS / USER FILES
+# ==========================================
+uploads/*
+!uploads/.gitkeep
+
+public/uploads/*
+!public/uploads/.gitkeep
+
+storage/
+temp/
+tmp/
+
+# ==========================================
+# CLOUD / CREDENTIAL FILES
+# ==========================================
+service-account*.json
+firebase-adminsdk*.json
+credentials.json
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==========================================
+# IDE / EDITORS
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# TESTING / COVERAGE
+# ==========================================
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# ==========================================
+# DEPLOYMENT / TEMPORARY FILES
+# ==========================================
+.vercel/
+.netlify/
+.serverless/
+*.local
+*.bak
+*.tmp
+*.swp
+
+# ==========================================
+# PYTHON (IF USED)
+# ==========================================
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# ==========================================
+# GENERATED FILES
+# ==========================================
+*.map
+*.min.js
+*.min.css
